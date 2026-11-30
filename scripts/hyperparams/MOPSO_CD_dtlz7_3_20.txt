@@ -1,0 +1,5 @@
+w: 0.561978470279896 (float)
+c1: 1.9824508135271781 (float)
+c2: 2.9951171097754044 (float)
+max_velocity_rate: 0.8571971000088359 (float)
+archive_size: 345 (int)

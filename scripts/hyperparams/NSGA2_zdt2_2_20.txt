@@ -1,0 +1,4 @@
+recombination_probability: 0.545285441940612 (float)
+eta_recombination: 67 (int)
+mutation_probability: 0.07644750498397264 (float)
+eta_mutation: 25 (int)
