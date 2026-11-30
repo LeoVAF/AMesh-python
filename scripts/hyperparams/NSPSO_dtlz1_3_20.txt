@@ -1,0 +1,7 @@
+omega: 0.09377741089412418 (float)
+c1: 2.794372990401985 (float)
+c2: 0.4684933147717761 (float)
+chi: 0.8764057638223368 (float)
+velocity_coefficient: 0.9506470237484446 (float)
+leader_selection_range: 37 (int)
+diversity_mechanism: niche count (str)

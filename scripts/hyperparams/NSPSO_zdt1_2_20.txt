@@ -1,0 +1,7 @@
+omega: 0.4337782817190887 (float)
+c1: 2.687927505754923 (float)
+c2: 1.401404390407416 (float)
+chi: 1.9089190920403596 (float)
+velocity_coefficient: 0.19883432819383828 (float)
+leader_selection_range: 13 (int)
+diversity_mechanism: max min (str)

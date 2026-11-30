@@ -1,0 +1,7 @@
+omega: 0.6334533209402484 (float)
+c1: 1.857568206796576 (float)
+c2: 0.602301181130237 (float)
+chi: 0.565591829873016 (float)
+velocity_coefficient: 0.5559675405843736 (float)
+leader_selection_range: 95 (int)
+diversity_mechanism: crowding distance (str)
